@@ -33,6 +33,10 @@ Pick the disclaimers that match your product. Replace placeholders. Place them n
 
 These are starting points based on common patterns. They are NOT legal advice. Some industries (health, legal, finance) have specific regulatory requirements that custom drafting must address. When in doubt, consult an attorney.
 
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
+
 ## License
 
 MIT for the disclaimer text. Use it however.
